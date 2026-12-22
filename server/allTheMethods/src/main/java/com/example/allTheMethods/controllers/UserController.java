@@ -2,6 +2,8 @@ package com.example.allTheMethods.controllers;
 
 import com.example.allTheMethods.dto.request.UpdateUserRequest;
 import com.example.allTheMethods.dto.response.UserResponse;
+import com.example.allTheMethods.exception.FileDeleteFailedException;
+import com.example.allTheMethods.exception.FileFailedUploadException;
 import com.example.allTheMethods.service.UsersService;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
@@ -56,14 +58,21 @@ public class UserController {
     }
 
     @PostMapping("/{id}/image")
-    public ResponseEntity<UserResponse> uploadImage(@PathVariable Long id, @RequestParam("file") MultipartFile file) throws IOException{
-        System.out.println("got in the endpoint");
-        return ResponseEntity.ok(usersService.uploadImage(id,file));
+    public ResponseEntity<UserResponse> uploadImage(@PathVariable Long id, @RequestParam("file") MultipartFile file){
+        try{
+            return ResponseEntity.ok(usersService.uploadImage(id,file));
+        } catch (IOException exception){
+            throw new FileFailedUploadException(exception);
+        }
     }
 
     @DeleteMapping("/{id}/image")
-    public ResponseEntity<UserResponse> deleteImage(@PathVariable Long id) throws IOException{
-        return ResponseEntity.ok(usersService.deleteImage(id));
+    public ResponseEntity<UserResponse> deleteImage(@PathVariable Long id){
+        try{
+            return ResponseEntity.ok(usersService.deleteImage(id));
+        } catch (IOException exception) {
+            throw new FileDeleteFailedException(exception);
+        }
     }
 
 }

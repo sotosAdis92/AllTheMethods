@@ -1,8 +1,6 @@
-package com.example.allTheMethods.controllers;
+package com.example.allTheMethods.exception;
 
 import com.example.allTheMethods.dto.response.ErrorResponse;
-import com.example.allTheMethods.exception.NullUserException;
-import com.example.allTheMethods.exception.UsernameAlreadyExistsException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.context.support.DefaultMessageSourceResolvable;
