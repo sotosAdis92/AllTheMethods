@@ -308,4 +308,23 @@ VALUES
      '\int_{0}^{6}x^2-3x+5',
      'Simpson',
      'x^2 - 3x + 5',
-     '{"integrationSpaceA": 0, "integrationSpaceB": 6, "hParameter": 0.5}');
+     '{"integrationSpaceA": 0, "integrationSpaceB": 6, "hParameter": 0.5}'),
+
+(21,'Circles III','Linear Systems','Hard','Given the following matrix, approximate its eigenvalues ' ||
+                                          'using the Gerschgorin Circles Method. For ' ||
+                                          'Each blank space below, there is a text field, with the corresponding ' ||
+                                          'final result of the method at each step, you may write the final ' ||
+                                          'result in there, rounded to the nearest 3rd decimal point. You may assume ' ||
+                                          'that using the method ' ||
+                                          'only one outcome of the' ||
+                                          ' polynomial is possible,' ||
+                                          ' and you may assume that ' ||
+                                          'the problem converages.',
+    15,
+    '\begin{bmatrix}9 & 2 & 1 \\-2 & 5 & 2 \\1 & 1 & 4 \\\end{bmatrix}',
+    'Gerschgorin Circles',
+    '[9,2,1],[-2,5,2],[1,1,4]',
+    '{}');
+
+
+
