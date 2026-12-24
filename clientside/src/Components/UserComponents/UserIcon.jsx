@@ -10,6 +10,7 @@ const UserIcon = (props) => {
   useEffect(() => {
     getUserTotalPoints(props.userId);
   });
+
   getUserTotalPoints(props.userId).then((response) => {
     SetPoints(response.data);
   });
