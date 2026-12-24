@@ -72,7 +72,7 @@ VALUES
      'x^2 - 2',
      '{"integrationSpaceA": 1, "integrationSpaceB": 6, "hParameter": 1}');
 
- */
+
 
 INSERT INTO problem(number,title,category,difficulty,description,points,problem_string,problem_type,function_string,problem_parameters)
 VALUES
@@ -165,6 +165,8 @@ VALUES
      'Simpson',
      '3x^2 + 2x',
      '{"integrationSpaceA": 0, "integrationSpaceB": 2, "hParameter": 0.5}'),
+
+
 
     (12,'Simpson IV','Integrals','Hard','Given the following function, and integration spaces from A to B, approximate its solution ' ||
                                         'using the Simpson Integration Method. For ' ||
@@ -327,4 +329,4 @@ VALUES
     '{}');
 
 
-
+*/

@@ -112,9 +112,9 @@ public class UserProblemServiceImlp implements UserProblemService {
     }
 
     @Override
-    public UserProblemStatsResponse countProblemsByUserAndTypeAndDifficulty(int id, String type) {
+    public List<UserProblemStatsResponse> countProblemsByUserAndTypeAndDifficulty(int id, String type) {
         Users user = jwtUtil.getLoggedInUser();
-        UserProblemStatsResponse difficultyStatsResponse = new UserProblemStatsResponse("",0L,0L);
+        List<UserProblemStatsResponse> difficultyStatsResponse = new ArrayList<>();
         if(user!=null){
             difficultyStatsResponse = userProblemsRepository.countProblemsByUserAndTypeAndDifficulty((long) id, type);
             System.out.println(difficultyStatsResponse);

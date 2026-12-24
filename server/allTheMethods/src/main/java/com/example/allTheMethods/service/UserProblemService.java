@@ -15,6 +15,6 @@ public interface UserProblemService {
     List<UserProblemStatsResponse> countDistinctSolvedProblemsByDifficultyForUser(int id);
     List<CategoryStatsResponse> countDistinctSolvedProblemsByCategoryForUser(int id);
     SummaryResponse countSummeryOfUser(int id);
-    UserProblemStatsResponse countProblemsByUserAndTypeAndDifficulty(int id, String type);
+    List<UserProblemStatsResponse> countProblemsByUserAndTypeAndDifficulty(int id, String type);
     Long countTotalPointsOfUser(long id);
 }

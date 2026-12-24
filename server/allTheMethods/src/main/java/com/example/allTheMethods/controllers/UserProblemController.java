@@ -81,9 +81,9 @@ public class UserProblemController {
 
     @GetMapping("/type/{id}")
     @PreAuthorize("#id == authentication.principal.id")
-    public ResponseEntity<UserProblemStatsResponse> countProblemsSolvedByUserAndType(@PathVariable("id") int id, @RequestParam(name = "type") String type){
+    public ResponseEntity<List<UserProblemStatsResponse>> countProblemsSolvedByUserAndType(@PathVariable("id") int id, @RequestParam(name = "type") String type){
         System.out.println(type);
-        UserProblemStatsResponse userProblemStatsResponse = userProblemService.countProblemsByUserAndTypeAndDifficulty(id,type);
+        List<UserProblemStatsResponse> userProblemStatsResponse = userProblemService.countProblemsByUserAndTypeAndDifficulty(id,type);
         return ResponseEntity.ok(userProblemStatsResponse);
     }
 }
