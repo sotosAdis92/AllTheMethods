@@ -11,6 +11,7 @@ const ProblemTypePage = () => {
   const [countDistinct, setCountDistinct] = useState([]);
   const { type } = useParams();
   const { user } = useAuth();
+  console.log(type);
   const userId = user?.id;
   console.log(userId);
   const navigate = useNavigate();
@@ -38,7 +39,7 @@ const ProblemTypePage = () => {
     }
   }, [userId, type]);
 
-  const listOfUserData = countDistinct.map((item, i) => {
+  const listOfUserData = countDistinct.flat().map((item, i) => {
     return (
       <div key={i} className="containerTypesSolved">
         <ProblemDifficulty
