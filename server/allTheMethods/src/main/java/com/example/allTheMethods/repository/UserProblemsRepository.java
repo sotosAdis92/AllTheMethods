@@ -40,6 +40,6 @@ public interface UserProblemsRepository extends JpaRepository<UserProblem, Long>
     @Query("SELECT p.difficulty,COUNT(p.difficulty),COUNT(up.user.id) FROM Problem p LEFT JOIN UserProblem up ON p.id = up.problem.id AND up.user.id = ?1 WHERE p.problemType LIKE ?2 GROUP BY p.difficulty")
     List<UserProblemStatsResponse> countProblemsByUserAndTypeAndDifficulty(@Param("userId") Long userId, @Param("type") String type);
 
-    @Query("SELECT SUM(p.points) FROM Problem p LEFT JOIN UserProblem up ON p.id = up.problem.id WHERE up.user.id = ?1")
+    @Query("SELECT case when SUM(p.points) is null then 0 else SUM(p.points) end FROM Problem p LEFT JOIN UserProblem up ON p.id = up.problem.id WHERE up.user.id = ?1")
     Long countTotalPointsOfUser(@Param("userId") Long userId);
 }
