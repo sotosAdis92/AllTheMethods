@@ -17,7 +17,7 @@ The app transforms that knowledge into an interactive learning experience, heavi
 --Newton-Raphson
 --Bisection
 --Regula-Falsi
---Descrete Newton-Raphson
+--Discrete Newton-Raphson
 --Fixed Point
 Gerschgorin Circles, Trapezodial Rule, Simpson Integrals, Runge Kutta, Improved Euler, Direct Euler, Three Point Derivative, Five Point Derivative, Richardson Extrapolation)
 
