@@ -12,7 +12,8 @@ The idea for *All The Methods* was born from a series of personal notes taken du
 
 The app transforms that knowledge into an interactive learning experience, heavily inspired by platforms like **Leetcode**—but for math. Instead of coding problems, users solve mathematical problems using numerical techniques. The focus is on **individual progress**.
 
-### Total Methods Implemented: 14
+### Total Methods Implemented: 15
+(Newton-Raphson, Bisection, Regula-Falsi, Descrete Newton-Raphson, Fixed Point, Gerschgorin Circles, Trapezodial Rule, Simpson Integrals, Runge Kutta, Improved Euler, Direct Euler, Three Point Derivative, Five Point Derivative, Richardson Extrapolation)
 
 This Repository was created for the storage and versioning control of the web app AllTheMethods, its a personal project developed in my 8th Semester of Studies, in my Attempt to Learn the Spring Framework and React.js
 This was my first ever project with these technologies and i am constantly trying to improve in them, from this project i learned the basics and intermediate subject matters of the Spring framework and react library, as well as Unit testing with JUnit 5, the katex library for LaTex rendering in the web, PostgreSQL Database.
